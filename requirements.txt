@@ -3,5 +3,4 @@ uvicorn
 pydantic
 joblib
 pandas
-scikit-learn
-seaborn
+scikit-learn==1.9.1
